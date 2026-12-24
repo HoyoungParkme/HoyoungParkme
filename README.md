@@ -41,6 +41,7 @@ $ cat principle.txt
 
 ## ~/certs
 
+`2026.12` 정보처리기사<br>
 `2025.12` Salesforce Certified Data Cloud Consultant<br>
 `2024.12` 빅데이터분석기사<br>
 `2024.03` 데이터분석 준전문가 (ADsP)<br>
