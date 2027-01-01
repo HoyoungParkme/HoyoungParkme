@@ -32,11 +32,11 @@ $ cat principle.txt
 ## ~/git log --blog
 
 <!-- BLOG-POST-LIST:START -->
+`2027.01.01` [카카오톡 무료 백업에 사진도 저장될까? 톡클라우드와 차이, 14일 복원 기한](https://hypark.tistory.com/46)<br>
+`2027.01.01` [단순변심 반품 기간, 받은 날부터 어떻게 셀까? 포장 개봉과 왕복 배송비 기준](https://hypark.tistory.com/45)<br>
+`2027.01.01` [폐가전 무료수거, 소형가전만 버려도 될까? 5개 미만일 때와 수거하지 않는 품목](https://hypark.tistory.com/44)<br>
 `2026.12.31` [예금자보호 1억, 같은 은행에 통장 여러 개면 합산될까? 이자 포함 기준과 별도로 보호되는 연금](https://hypark.tistory.com/43)<br>
 `2026.12.31` [노로바이러스 굴 익혀먹으면 괜찮을까? 중심온도 85℃에서 1분 이상, 포장 표시와 가족 간 전파 예방법](https://hypark.tistory.com/42)<br>
-`2026.12.31` [2027 새해 해돋이 시간, 간절곶 7시 31분&middot;정동진 7시 39분&middot;서울 7시 47분과 산에서 빨라지는 이유](https://hypark.tistory.com/41)<br>
-`2026.12.30` [자동차 검사 기간 지나면 과태료 얼마? 지연 30일 이내 4만원&middot;115일 이상 60만원과 검사기간 조회 방법](https://hypark.tistory.com/40)<br>
-`2026.11.16` [Claude 디자인, 한 줄 프롬프트의 진실: 쇼츠 속 화면과 내 화면이 다른 이유](https://hypark.tistory.com/39)<br>
 <!-- BLOG-POST-LIST:END -->
 
 ## ~/certs
