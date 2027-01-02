@@ -32,11 +32,11 @@ $ cat principle.txt
 ## ~/git log --blog
 
 <!-- BLOG-POST-LIST:START -->
+`2027.01.02` [훼손된 지폐 교환, 은행에서도 될까? 찢어진 돈 4분의 3 기준과 불에 탄 돈 보관법](https://hypark.tistory.com/49)<br>
+`2027.01.02` [독감 무료접종 기간, 2027년 1월에도 맞을 수 있을까? 4월 30일까지 대상과 준비물](https://hypark.tistory.com/48)<br>
+`2027.01.02` [2027 화천 산천어축제 입장료, 얼음낚시 2만5천원에 상품권도 줄까? 예약과 현장접수 차이](https://hypark.tistory.com/47)<br>
 `2027.01.01` [카카오톡 무료 백업에 사진도 저장될까? 톡클라우드와 차이, 14일 복원 기한](https://hypark.tistory.com/46)<br>
 `2027.01.01` [단순변심 반품 기간, 받은 날부터 어떻게 셀까? 포장 개봉과 왕복 배송비 기준](https://hypark.tistory.com/45)<br>
-`2027.01.01` [폐가전 무료수거, 소형가전만 버려도 될까? 5개 미만일 때와 수거하지 않는 품목](https://hypark.tistory.com/44)<br>
-`2026.12.31` [예금자보호 1억, 같은 은행에 통장 여러 개면 합산될까? 이자 포함 기준과 별도로 보호되는 연금](https://hypark.tistory.com/43)<br>
-`2026.12.31` [노로바이러스 굴 익혀먹으면 괜찮을까? 중심온도 85℃에서 1분 이상, 포장 표시와 가족 간 전파 예방법](https://hypark.tistory.com/42)<br>
 <!-- BLOG-POST-LIST:END -->
 
 ## ~/certs
